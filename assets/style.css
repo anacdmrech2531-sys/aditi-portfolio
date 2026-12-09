@@ -304,3 +304,4 @@ footer{max-width:1180px;margin:120px auto 0;padding:24px 32px 0;border-top:1px s
 .awards ul{list-style:none}.awards li{padding:4px 0}
 @media (max-width:860px){.beyond-grid,.awards{grid-template-columns:1fr}}
 .contact-mail{margin:-20px 0 32px;font-family:Fraunces,serif;font-size:22px;color:#F7F3EA}
+.hero-photo img{object-position:50% 25%}
