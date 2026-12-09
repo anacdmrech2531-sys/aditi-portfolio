@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anacdmrech2531-sys.github.io/aditi-portfolio/sitemap.xml

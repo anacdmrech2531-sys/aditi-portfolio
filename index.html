@@ -4,10 +4,26 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Aditi Ashok Nagdive · Food Scientist, Formulator &amp; Baker</title>
-<meta name="claude:search" content="An animated personal portfolio website for a food scientist and home baker. Visitors scroll through an intro, a career timeline, education, research, flip-card recipes, a sideways photo gallery, skills and contact. Sage green and warm cream with saffron accents, serif headings and smooth scroll animations.">
+<meta name="claude:search" content="An animated personal portfolio website for a food scientist and baker. Visitors scroll through an intro, a career timeline, education, research case studies, a scroll-driven millet ice cream story, recipe pages with nutrition rings, a sideways photo gallery, skills and a contact form. Sage green and warm cream with saffron accents, serif headings and smooth scroll animations.">
 <meta name="description" content="Aditi Ashok Nagdive: food product development, food safety and community nutrition. Portfolio, research, recipes and kitchen stories.">
+<meta name="author" content="Aditi Ashok Nagdive">
+<meta name="theme-color" content="#3E5C4E">
+<link rel="canonical" href="https://anacdmrech2531-sys.github.io/aditi-portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://anacdmrech2531-sys.github.io/aditi-portfolio/">
+<meta property="og:site_name" content="Aditi Ashok Nagdive">
 <meta property="og:title" content="Aditi Ashok Nagdive · Food Scientist &amp; Formulator">
-<meta property="og:description" content="Formulating food that's better for people, and studying the systems that put it on the plate.">
+<meta property="og:description" content="Food product development, food safety and community nutrition. Research, case studies, recipes and kitchen stories.">
+<meta property="og:image" content="https://anacdmrech2531-sys.github.io/aditi-portfolio/assets/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aditi Ashok Nagdive, food scientist, holding a strawberry cream cake">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aditi Ashok Nagdive · Food Scientist &amp; Formulator">
+<meta name="twitter:description" content="Food product development, food safety and community nutrition.">
+<meta name="twitter:image" content="https://anacdmrech2531-sys.github.io/aditi-portfolio/assets/og-card.jpg">
+<link rel="preload" as="image" href="assets/img/portrait-aditi.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Aditi Ashok Nagdive","jobTitle":"Food Formulator","url":"https://anacdmrech2531-sys.github.io/aditi-portfolio/","image":"https://anacdmrech2531-sys.github.io/aditi-portfolio/assets/img/portrait-aditi.jpg","worksFor":{"@type":"Organization","name":"Cibitas Systems"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Pondicherry University"},{"@type":"CollegeOrUniversity","name":"Sant Gadge Baba Amravati University"}],"knowsAbout":["Food product development","Food safety","Community nutrition","Millets","Baking and patisserie","Sensory evaluation"],"sameAs":["https://www.linkedin.com/in/aditi-nagdive-981a91222"]}</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌾</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,8 +48,8 @@
       <li><a href="#about">About</a></li>
       <li><a href="#experience">Journey</a></li>
       <li><a href="#research">Research</a></li>
-      <li><a href="#kitchen">Culinary</a></li>
-      <li><a href="#skills">Skills</a></li>
+      <li><a href="#millet">Millet Lab</a></li>
+      <li><a href="#kitchen">Recipes</a></li>
       <li><a href="#contact" class="nav-cta">Say hello</a></li>
     </ul>
   </nav>
@@ -43,7 +59,7 @@
 
 <div class="mobile-menu">
   <a href="#about">About</a><a href="#experience">Journey</a><a href="#research">Research</a>
-  <a href="#kitchen">Culinary</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  <a href="#millet">Millet Lab</a><a href="#kitchen">Recipes</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
 </div>
 
 <main id="smooth">
@@ -51,6 +67,7 @@
 <!-- HERO -->
 <section class="hero" id="top">
   <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <canvas class="sprinkles" aria-hidden="true"></canvas>
   <div class="hero-grid">
     <div class="hero-text">
       <p class="kicker reveal-up">Food scientist · Product developer · Nutrition</p>
@@ -62,7 +79,7 @@
       <p class="hero-lede reveal-up">Working across product development, food safety and community nutrition. Currently a SIFF Fellow with RySS and a Food Formulator at Cibitas Systems.</p>
       <div class="hero-cta reveal-up">
         <a href="#experience" class="btn btn-primary magnetic"><span>See my work</span></a>
-        <a href="#kitchen" class="btn btn-ghost magnetic"><span>Culinary portfolio</span></a>
+        <a href="#kitchen" class="btn btn-ghost magnetic"><span>Recipes &amp; bakes</span></a>
       </div>
     </div>
     <div class="hero-visual">
@@ -262,24 +279,96 @@
   </div>
 </section>
 
-<!-- RESEARCH -->
+<!-- RESEARCH / CASE STUDIES -->
 <section class="section research" id="research">
   <div class="wrap">
-    <div class="sec-label reveal-up">04 / Research</div>
+    <div class="sec-label reveal-up">04 / Research &amp; case studies</div>
     <h2 class="sec-title split">Questions worth tasting.</h2>
-    <div class="research-list">
-      <details class="r-item reveal-up" open>
-        <summary><span class="r-no">01</span><span class="r-title">Development &amp; Evaluation of Pearl Millet Milk Ice Cream</span><span class="r-plus"></span></summary>
-        <div class="r-body"><p>A low-sugar, dairy-free ice cream using pearl millet milk as a nutritious alternative to conventional ice cream. Nutritional and sensory analysis, plus a survey of 200+ people on awareness and acceptance of millet-based products. Included industry exposure at Minkan Agro Industries (Millet Bank), Hyderabad.</p><span class="r-meta">Master's dissertation · Guide: Dr. Narayanasamy Sangeetha, Pondicherry University · 2023</span></div>
-      </details>
-      <details class="r-item reveal-up">
-        <summary><span class="r-no">02</span><span class="r-title">Social Media Trends, Digital Food Content &amp; Food Choices</span><span class="r-plus"></span></summary>
-        <div class="r-body"><p>Cross-sectional study with 204 college students in Nagpur. 71% reported stronger food cravings after seeing digital food content, with visual appeal and influencer recommendations as key drivers.</p><span class="r-meta">Advanced Diploma dissertation · Guide: Dr. Pritam Ambulkar · 2025–26</span></div>
-      </details>
-      <details class="r-item reveal-up">
-        <summary><span class="r-no">03</span><span class="r-title">Sustainable Food Waste: Bakery Waste to Animal Feed</span><span class="r-plus"></span></summary>
-        <div class="r-body"><p>Conversion processes that turned bakery waste into animal feed at 70% waste-reduction efficiency, with a 15-person research team.</p><span class="r-meta">IIT Guwahati · Guide: Dr. Siddhartha Singha · 2024</span></div>
-      </details>
+    <p class="sec-intro reveal-up">Three projects, from the lab bench to the field: what the problem was, how I approached it, and what came out of it.</p>
+
+    <article class="case">
+      <div class="case-visual"><div class="case-img"><img src="assets/img/lab/lab-fat-extraction-unit-millet-samples.jpg" alt="Fat extraction unit running on millet samples" loading="lazy"></div><span class="case-no">01</span></div>
+      <div class="case-body">
+        <span class="case-tag reveal-up">Master's dissertation · Pondicherry University · 2023</span>
+        <h3 class="case-title split">Pearl millet milk ice cream</h3>
+        <dl class="case-cpo">
+          <div class="reveal-up"><dt>Challenge</dt><dd>Conventional ice cream is high in sugar and dairy, and millets rarely make it into everyday treats.</dd></div>
+          <div class="reveal-up"><dt>Approach</dt><dd>Developed a low-sugar, dairy-free ice cream on a pearl millet milk base, then ran nutritional and sensory analysis and a consumer survey. Industry exposure at Minkan Agro Industries (Millet Bank), Hyderabad.</dd></div>
+          <div class="reveal-up"><dt>Outcome</dt><dd>A creamy millet-based prototype with strong consumer acceptance and evidence on how people perceive millet products.</dd></div>
+        </dl>
+        <div class="case-metrics">
+          <div class="reveal-up"><b data-count="200" data-suffix="+">0</b><span>people surveyed</span></div>
+          <div class="reveal-up"><b data-count="75" data-suffix="%">0</b><span>acceptance in sensory trials</span></div>
+          <div class="reveal-up"><b>0</b><span>dairy in the base</span></div>
+        </div>
+        <p class="case-meta reveal-up">Guide: Dr. Narayanasamy Sangeetha · <a href="#millet" class="link-arrow">Read the Millet Lab story</a></p>
+      </div>
+    </article>
+
+    <article class="case flip">
+      <div class="case-visual"><div class="case-img"><img src="assets/img/lab/lab-feed-trials-2024.jpg" alt="Feed sample trials from bakery waste, 2024" loading="lazy"></div><span class="case-no">02</span></div>
+      <div class="case-body">
+        <span class="case-tag reveal-up">IIT Guwahati · 2024</span>
+        <h3 class="case-title split">Bakery waste to animal feed</h3>
+        <dl class="case-cpo">
+          <div class="reveal-up"><dt>Challenge</dt><dd>Bakeries discard large volumes of unsold and off-spec product that still carry useful energy and nutrients.</dd></div>
+          <div class="reveal-up"><dt>Approach</dt><dd>Worked in a 15-person research team on conversion processes that turn bakery waste into a safe, usable animal feed, with feed sample trials.</dd></div>
+          <div class="reveal-up"><dt>Outcome</dt><dd>A process reaching 70% waste-reduction efficiency, showing a circular route for bakery by-products.</dd></div>
+        </dl>
+        <div class="case-metrics">
+          <div class="reveal-up"><b data-count="70" data-suffix="%">0</b><span>waste-reduction efficiency</span></div>
+          <div class="reveal-up"><b data-count="15">0</b><span>person research team</span></div>
+        </div>
+        <p class="case-meta reveal-up">Guide: Dr. Siddhartha Singha</p>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="case-visual"><div class="case-ring">
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="84" class="ring-bg"/><circle cx="100" cy="100" r="84" class="ring-fg" data-pct="71"/></svg>
+        <div><b data-count="71" data-suffix="%">0</b><span>felt stronger cravings after seeing food content online</span></div>
+      </div><span class="case-no">03</span></div>
+      <div class="case-body">
+        <span class="case-tag reveal-up">Advanced Diploma dissertation · 2025–26</span>
+        <h3 class="case-title split">Digital food content &amp; food choices</h3>
+        <dl class="case-cpo">
+          <div class="reveal-up"><dt>Challenge</dt><dd>Young adults see food on their feeds all day. How much does it shape what they actually eat?</dd></div>
+          <div class="reveal-up"><dt>Approach</dt><dd>A cross-sectional study with 204 college students in Nagpur on social media habits, food content exposure and food choices.</dd></div>
+          <div class="reveal-up"><dt>Outcome</dt><dd>71% reported stronger cravings after seeing digital food content, with visual appeal and influencer recommendations as the key drivers.</dd></div>
+        </dl>
+        <div class="case-metrics">
+          <div class="reveal-up"><b data-count="204">0</b><span>students surveyed</span></div>
+          <div class="reveal-up"><b data-count="71" data-suffix="%">0</b><span>reported stronger cravings</span></div>
+        </div>
+        <p class="case-meta reveal-up">Guide: Dr. Pritam Ambulkar</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- MILLET LAB -->
+<section class="section millet" id="millet">
+  <div class="wrap">
+    <div class="sec-label reveal-up">05 / The Millet Lab</div>
+    <h2 class="sec-title split">From grain to <em>scoop.</em></h2>
+    <p class="sec-intro reveal-up">How a humble pearl millet became a dairy-free, low-sugar ice cream. Scroll through the process.</p>
+    <div class="ml">
+      <div class="ml-visual">
+        <div class="ml-orb">
+          <svg class="ml-ring" viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" class="ring-bg"/><circle cx="100" cy="100" r="92" class="ring-fg ml-prog"/></svg>
+          <div class="ml-grains" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="ml-icons" aria-hidden="true"><span class="on">🌾</span><span>💧</span><span>🥛</span><span>🍨</span><span>📋</span></div>
+        </div>
+        <div class="ml-count"><b class="ml-cur">01</b> / 05</div>
+      </div>
+      <ol class="ml-steps">
+        <li class="ml-step on"><span>Grain</span><h3>Pearl millet, cleaned and soaked</h3><p>Bajra is drought-hardy, rich in iron and fibre, and grown by smallholders across India. The work starts with cleaning and soaking the grain to soften it and reduce anti-nutrients.</p></li>
+        <li class="ml-step"><span>Extraction</span><h3>Turning grain into milk</h3><p>Soaked millet is ground with water and filtered to a smooth millet milk: the dairy-free base for everything that follows.</p></li>
+        <li class="ml-step"><span>Formulation</span><h3>Low sugar, still creamy</h3><p>The mix is built with reduced sugar and a stabiliser for body, then pasteurised and aged so the texture holds up in the freezer.</p></li>
+        <li class="ml-step"><span>Freezing</span><h3>Churned into ice cream</h3><p>The aged mix is frozen and churned to trap air and keep ice crystals small, giving a smooth scoop without dairy fat.</p></li>
+        <li class="ml-step"><span>Evidence</span><h3>Tested with real people</h3><p>Nutritional analysis, sensory evaluation with consumer panels, and a 200+ person survey on awareness and acceptance of millet-based products.</p>
+          <div class="ml-stats"><div><b data-count="200" data-suffix="+">0</b><small>surveyed</small></div><div><b data-count="75" data-suffix="%">0</b><small>acceptance</small></div><div><b>Low</b><small>sugar</small></div></div></li>
+      </ol>
     </div>
   </div>
 </section>
@@ -287,9 +376,9 @@
 <!-- KITCHEN / RECIPES -->
 <section class="section kitchen" id="kitchen">
   <div class="wrap">
-    <div class="sec-label reveal-up">05 / Culinary portfolio</div>
+    <div class="sec-label reveal-up">06 / Recipes &amp; bakes</div>
     <h2 class="sec-title split">Culinary &amp; product work.</h2>
-    <p class="sec-intro reveal-up">Hands-on product work beyond the lab: breads, patisserie and chocolate, from my bakery training, bean-to-bar chocolate internship and years running a home bakery. Tap a card for details.</p>
+    <p class="sec-intro reveal-up">Hands-on product work beyond the lab: breads, patisserie and chocolate, from my bakery training, bean-to-bar chocolate internship and years running a home bakery. Open any card for the full recipe, method and nutrition.</p>
     <div class="filters reveal-up">
       <button class="active" data-filter="all">All</button>
       <button data-filter="bake">Bakes</button>
@@ -303,7 +392,7 @@
 <!-- HORIZONTAL GALLERY -->
 <section class="hscroll" id="gallery">
   <div class="hscroll-pin">
-    <div class="hscroll-head wrap"><div class="sec-label">06 / Gallery</div><h2 class="sec-title">From the kitchen &amp; the lab.</h2></div>
+    <div class="hscroll-head wrap"><div class="sec-label">07 / Gallery</div><h2 class="sec-title">From the kitchen &amp; the lab.</h2></div>
     <div class="hscroll-track" id="gallery-track"></div>
   </div>
 </section>
@@ -311,7 +400,7 @@
 <!-- SKILLS -->
 <section class="section skills" id="skills">
   <div class="wrap">
-    <div class="sec-label reveal-up">07 / Skills</div>
+    <div class="sec-label reveal-up">08 / Skills</div>
     <h2 class="sec-title split">What I bring to the table.</h2>
     <div class="skills-grid">
       <div>
@@ -337,7 +426,7 @@
 <!-- BEYOND -->
 <section class="section beyond" id="beyond">
   <div class="wrap">
-    <div class="sec-label reveal-up">08 / Beyond work</div>
+    <div class="sec-label reveal-up">09 / Beyond work</div>
     <h2 class="sec-title split">Food is for everyone.</h2>
     <div class="beyond-grid">
       <div class="b-card reveal-up"><span class="b-yr">2021–22</span><h3>Robin Hood Army</h3><p>Led food distribution serving 500+ meals a month to undernourished communities, taught 25+ children through Robin Hood Academy and coordinated 40+ volunteers.</p></div>
@@ -364,13 +453,26 @@
 <!-- CONTACT -->
 <section class="section contact" id="contact">
   <div class="wrap">
-    <div class="sec-label reveal-up">09 / Contact</div>
+    <div class="sec-label reveal-up">10 / Contact</div>
     <h2 class="contact-big split">Let's cook up<br><em>something good.</em></h2>
     <p class="sec-intro reveal-up">Open to food product development, nutrition and research collaborations.</p>
     <p class="contact-mail reveal-up" data-show="email"></p>
-    <div class="contact-links reveal-up">
-      <a class="btn btn-primary magnetic" href="#" data-contact="email"><span>Email me</span></a>
-      <a class="btn btn-ghost magnetic" href="#" data-contact="linkedin" target="_blank" rel="noopener"><span>LinkedIn</span></a>
+    <div class="contact-grid">
+      <form class="cform reveal-up" novalidate>
+        <div class="field"><input id="cf-name" name="name" required autocomplete="name" placeholder=" "><label for="cf-name">Your name</label><i></i></div>
+        <div class="field"><input id="cf-email" name="email" type="email" required autocomplete="email" placeholder=" "><label for="cf-email">Email</label><i></i></div>
+        <div class="field"><textarea id="cf-msg" name="message" rows="4" required placeholder=" "></textarea><label for="cf-msg">What would you like to make together?</label><i></i></div>
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn-primary magnetic" type="submit"><span class="cf-label">Send message</span></button>
+        <p class="cf-status" role="status" aria-live="polite"></p>
+      </form>
+      <div class="contact-side reveal-up">
+        <p>Prefer email or LinkedIn?</p>
+        <div class="contact-links">
+          <a class="btn btn-ghost magnetic" href="#" data-contact="email"><span>Email me</span></a>
+          <a class="btn btn-ghost magnetic" href="#" data-contact="linkedin" target="_blank" rel="noopener"><span>LinkedIn</span></a>
+        </div>
+      </div>
     </div>
   </div>
   <footer>
@@ -380,6 +482,23 @@
 </section>
 
 </main>
+
+<!-- RECIPE PAGE -->
+<div class="rp" role="dialog" aria-modal="true" aria-labelledby="rp-title" hidden data-lenis-prevent>
+  <button class="rp-close" aria-label="Close recipe"><i></i><i></i></button>
+  <div class="rp-scroll">
+    <header class="rp-hero"><div class="rp-hero-img"></div><div class="rp-hero-txt wrap"><small class="rp-kicker"></small><h2 id="rp-title"></h2><div class="rp-meta"></div></div></header>
+    <div class="wrap rp-body">
+      <p class="rp-blurb"></p>
+      <div class="rp-grid">
+        <aside class="rp-ing"><h3>Ingredients</h3><ul></ul></aside>
+        <div class="rp-method"><h3>Method</h3><ol></ol><div class="rp-tip"></div></div>
+      </div>
+      <div class="rp-nut"><h3>Nutrition <small></small></h3><div class="rings"></div><p class="rp-note">Approximate values per serving, calculated from standard ingredient data.</p></div>
+      <nav class="rp-nav"><a class="rp-prev" href="#"></a><a class="rp-next" href="#"></a></nav>
+    </div>
+  </div>
+</div>
 
 <script src="assets/vendor/gsap.min.js"></script>
 <script src="assets/vendor/ScrollTrigger.min.js"></script>
